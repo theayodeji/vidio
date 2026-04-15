@@ -1,0 +1,48 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.badge::before {
+  content: "";
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.pending {
+  color: #94a3b8;
+  background: rgba(148, 163, 184, 0.12);
+}
+.processing {
+  color: #f59e0b;
+  background: rgba(245, 158, 11, 0.12);
+  animation: pulse 1.5s infinite;
+}
+.ready {
+  color: #00d4e8;
+  background: rgba(0, 212, 232, 0.12);
+}
+.error {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.12);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
